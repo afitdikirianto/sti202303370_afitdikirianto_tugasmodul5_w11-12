@@ -34,7 +34,7 @@ class _EventListPageState extends State<EventListPage> {
         p.longitude,
         event.lat,
         event.lng,
-      );
+      );//hai nico disini
 
       return {
         "title": event.title,
